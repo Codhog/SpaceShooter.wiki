@@ -1,0 +1,1 @@
+This is a 2D top-down infinity-runner style shooting game. User is immersed in the space environment while trying to survive from infinity waves of enemies' spaceship. User score through increasing surviving time and destroying enemies' ships and the score will be kept in local ranking.
